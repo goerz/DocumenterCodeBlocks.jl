@@ -17,6 +17,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
    stays intact), while a code span starting the next word always is
    ("Sort `v` in place. `alg` controls …" cuts before `alg`). ([#16])
 
+### Changed
+ - A docstring's signature block is now its first code block, which the
+   summary paragraph may precede; the brief remains the first sentence of the
+   first prose paragraph, before or after that block. A code block further
+   down — under a `# Examples` heading, say — is still example code, and a
+   docstring without a signature block is still reported as such. ([#19])
+
 ## [v1.3.0] - 2026-08-13
 
 ### Added
@@ -114,3 +121,4 @@ See [README.md](README.md) and the documentation for details.
 [#13]: https://github.com/fredrikekre/DocumenterCodeBlocks.jl/issues/13
 [#14]: https://github.com/fredrikekre/DocumenterCodeBlocks.jl/issues/14
 [#16]: https://github.com/fredrikekre/DocumenterCodeBlocks.jl/issues/16
+[#19]: https://github.com/fredrikekre/DocumenterCodeBlocks.jl/issues/19
